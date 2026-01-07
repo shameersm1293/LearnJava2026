@@ -9,6 +9,7 @@ public class Fibonacci {
 		int b = 1;
 		
 //		int c =1;
+		//int abc
 		
 		for(int i =1; i<8; i++) {
 			
